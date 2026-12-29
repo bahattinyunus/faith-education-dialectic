@@ -18,9 +18,6 @@
 
 # inanc-egitim-diyalektigi ⚖️
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > **Metodolojik Duruş:** Bu deponun (repository) mimarları hiçbir inancın, ideolojinin, seküler veya teolojik doktrinin tarafı değildir. Bu proje; din ve inanç olgusunun formel eğitim sistemleri içerisindeki yerini, sebep olduğu toplumsal çıktıları ve psikolojik kırılmaları felsefi, sosyolojik ve istatistiki verilerle inceleyen **nesnel bir hakikat arayışıdır ve akademik bir araştırma deposudur.**
 
 ---
